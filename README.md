@@ -32,7 +32,7 @@ A skill melhora a escrita, mas não garante resultado em detector de IA. As medi
 
 ## Dados
 
-O plugin é só texto de instrução. Não tem servidor, script nem conector, não coleta, não guarda e não envia dados.
+O plugin é só texto de instrução. Não tem servidor, script nem conector, não coleta, não guarda e não envia dados. Veja a [política de privacidade](PRIVACY.md).
 
 ## Suporte
 
