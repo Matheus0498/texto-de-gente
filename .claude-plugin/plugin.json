@@ -1,0 +1,9 @@
+{
+  "name": "texto-de-gente",
+  "displayName": "Texto de Gente",
+  "version": "1.0.0",
+  "description": "Ajuda o Claude a escrever, revisar e traduzir textos em português do Brasil e inglês com linguagem natural, sem os vícios comuns de escrita de IA.",
+  "author": { "name": "Matheus Andrade" },
+  "license": "MIT",
+  "keywords": ["escrita", "revisao", "portugues", "writing", "editing"]
+}
