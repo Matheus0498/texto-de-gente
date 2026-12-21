@@ -3,7 +3,19 @@
   "displayName": "Texto de Gente",
   "version": "1.0.0",
   "description": "Ajuda o Claude a escrever, revisar e traduzir textos em português do Brasil e inglês com linguagem natural, sem os vícios comuns de escrita de IA.",
-  "author": { "name": "Matheus Andrade" },
+  "author": {
+    "name": "Matheus Andrade"
+  },
   "license": "MIT",
-  "keywords": ["escrita", "revisao", "portugues", "writing", "editing"]
+  "keywords": [
+    "escrita",
+    "revisão",
+    "português",
+    "writing",
+    "editing"
+  ],
+  "homepage": "https://github.com/Matheus0498/texto-de-gente",
+  "repository": "https://github.com/Matheus0498/texto-de-gente",
+  "documentationUrl": "https://github.com/Matheus0498/texto-de-gente#readme",
+  "supportUrl": "https://github.com/Matheus0498/texto-de-gente/issues"
 }
